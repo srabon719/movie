@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Media Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tvmaze.js" defer></script>
+</head>
+<body>
+  <div id="bg-backdrop"></div>
+
+  <h1>3D Media Explorer</h1>
+
+  <form id="search-form">
+    <input id="query" name="q" type="text" placeholder="Search movies, TV shows, or games..." required>
+    <select id="category">
+      <option value="all">All</option>
+      <option value="movies">Movies</option>
+      <option value="series">TV Series</option>
+      <option value="games">Video Games</option>
+    </select>
+    <input type="submit" value="Search">
+  </form>
+
+  <div class="slider-wrapper">
+    <button id="prev-btn" class="nav-btn" aria-label="Previous">&#9664;</button>
+    <div id="results"></div>
+    <button id="next-btn" class="nav-btn" aria-label="Next">&#9654;</button>
+  </div>
+
+  <p id="counter"></p>
+</body>
+</html>
